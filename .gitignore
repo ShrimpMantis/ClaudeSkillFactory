@@ -1,0 +1,6 @@
+# Ignore local build outputs
+*.zip
+
+# Ignore hidden system junk files
+.DS_Store
+__MACOSX/
